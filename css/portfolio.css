@@ -1,0 +1,22 @@
+body { color: #222f35; font-family: system-ui, sans-serif; }
+.course-nav { background: #142f33; color: #fff; }
+.course-nav .container { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem; padding-top: 1.3rem; padding-bottom: 1.3rem; }
+.course-nav a { color: inherit; }
+.course-nav div > div { display: flex; gap: 1.5rem; }
+#lead { height: auto; min-height: 0; padding: clamp(65px,11vw,132px) 18px; background-position: center; }
+#lead-content { position: relative; top: auto; left: auto; transform: none; }
+#lead-content h1 { font-size: clamp(3rem,8vw,7rem); line-height: 1.16; }
+#lead-content h2 { color: #ecf8f5; font-size: clamp(1.7rem,3vw,2.7rem); }
+#lead-content p { color: #fff; margin-bottom: 2rem; }
+#lead-overlay { background: rgb(15 51 54 / 87%); }
+.project-list { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.5rem; text-align: left; }
+.project-list article { display: flex; flex-direction: column; align-items: flex-start; gap: .8rem; padding: 1.8rem; min-width: 0; background: #fff; border: 1px solid #cbd8d8; border-radius: 8px; }
+.project-list h3 { margin: 0; font-size: 1.9rem; }
+.project-list p { margin: 0 0 1.5rem; }
+.project-list a { margin-top: auto; background: #24585b; border-color: #24585b; }
+footer { text-align: center; }
+@media (max-width: 767px) {
+    .project-list { grid-template-columns: 1fr; }
+    #about { padding: 42px 15px; }
+    #projects { padding: 42px 15px; }
+}
