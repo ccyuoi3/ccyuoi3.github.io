@@ -13,7 +13,8 @@ body { color: #222f35; font-family: system-ui, sans-serif; }
 .project-list article { display: flex; flex-direction: column; align-items: flex-start; gap: .8rem; padding: 1.8rem; min-width: 0; background: #fff; border: 1px solid #cbd8d8; border-radius: 8px; }
 .project-list h3 { margin: 0; font-size: 1.9rem; }
 .project-list p { margin: 0 0 1.5rem; }
-.project-list a { margin-top: auto; background: #24585b; border-color: #24585b; }
+.project-list a { margin-top: auto; color: #fff; background: #24585b; border-color: #24585b; }
+.project-list a:hover, .project-list a:focus { color: #fff; background: #193f42; border-color: #193f42; }
 footer { text-align: center; }
 @media (max-width: 767px) {
     .project-list { grid-template-columns: 1fr; }
